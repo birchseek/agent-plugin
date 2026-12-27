@@ -2,7 +2,7 @@
   "name": "birchseek",
   "displayName": "BirchSeek",
   "version": "1.1.0",
-  "description": "Research keywords, write SEO articles with every claim cited, approve each gate and publish, from Claude",
+  "description": "Research keywords and publish SEO articles with every claim cited. BirchSeek writes them with Anthropic's Claude models",
   "author": {
     "name": "BirchSeek",
     "email": "contact@birchseek.com",

@@ -20,8 +20,9 @@ claude plugin install birchseek@birchseek
 
 Then run `/mcp`, select `birchseek` and sign in.
 
-The plugin for Claude uses `https://api.birchseek.com/v1/mcp/no-ai-images`, which leaves out the two
-tools that make or edit images. For all tools, add the server yourself:
+The plugin for Claude uses `https://api.birchseek.com/v1/mcp/directory`. It leaves out the tools that
+make images with AI, the tools that take a password or key (connect your site in the BirchSeek
+dashboard), and the backlink exchange. For all tools, add the server yourself:
 
 ```sh
 claude mcp add --transport http birchseek https://api.birchseek.com/v1/mcp
@@ -30,7 +31,7 @@ claude mcp add --transport http birchseek https://api.birchseek.com/v1/mcp
 ### Claude on the web and Claude Desktop
 
 Open **Customize**, **Connectors**, **Add custom connector**. Name it BirchSeek and paste
-`https://api.birchseek.com/v1/mcp/no-ai-images`.
+`https://api.birchseek.com/v1/mcp`.
 
 ### Codex
 
@@ -82,6 +83,13 @@ A client without OAuth takes a token from **Settings, Account, API tokens** in B
 ## Check it
 
 Ask your agent: "List my BirchSeek projects." It calls `list_projects` and shows them.
+
+## Who writes the articles
+
+BirchSeek's own server writes the articles, not your agent. It sends your topic, your brand notes and
+the text of the source pages to AI models: Anthropic's Claude writes and edits the text, and smaller
+models that BirchSeek reaches through OpenRouter do checks and rankings. Your agent sees the drafts and
+the claims, and you approve them. See the [privacy policy](https://birchseek.com/privacy-policy/).
 
 ## What the agent can do
 

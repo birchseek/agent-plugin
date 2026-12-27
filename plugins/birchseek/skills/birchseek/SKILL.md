@@ -7,6 +7,8 @@ description: How to drive BirchSeek through its MCP tools. Use when the user ask
 
 BirchSeek writes SEO articles in a pipeline of eight steps. Four steps are gates. Each gate waits for an approval. You drive the run with the `birchseek` MCP tools.
 
+BirchSeek's server writes the articles with Anthropic's Claude models. The tools here do not take a password or key: when the site has no connector yet, ask the user to connect it at https://birchseek.com/app/connectors.
+
 ## Before you start
 
 1. Call `get_project`. Read `credits`, `credit_costs`, `active_runs` and `max_active_runs`.
