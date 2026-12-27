@@ -1,0 +1,20 @@
+{
+  "name": "birchseek",
+  "interface": {
+    "displayName": "BirchSeek"
+  },
+  "plugins": [
+    {
+      "name": "birchseek",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

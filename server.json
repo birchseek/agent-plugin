@@ -1,0 +1,41 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.birchseek/birchseek",
+  "title": "BirchSeek",
+  "description": "Research keywords, write cited SEO articles, approve each gate and publish to your site.",
+  "version": "2026.12.19",
+  "websiteUrl": "https://birchseek.com/docs/mcp/",
+  "icons": [
+    {
+      "src": "https://birchseek.com/favicon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": [
+        "any"
+      ]
+    },
+    {
+      "src": "https://birchseek.com/icon-192.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "192x192"
+      ]
+    },
+    {
+      "src": "https://birchseek.com/icon-512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.birchseek.com/v1/mcp"
+    },
+    {
+      "type": "sse",
+      "url": "https://api.birchseek.com/v1/mcp/sse"
+    }
+  ]
+}

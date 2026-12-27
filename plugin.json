@@ -1,0 +1,48 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "birchseek",
+  "version": "1.1.0",
+  "description": "Research keywords, write SEO articles with every claim cited, approve each gate and publish to your own site, from your agent.",
+  "author": {
+    "name": "BirchSeek",
+    "email": "contact@birchseek.com",
+    "url": "https://birchseek.com"
+  },
+  "homepage": "https://birchseek.com/docs/mcp/",
+  "repository": "https://github.com/birchseek/agent-plugin",
+  "license": "MIT",
+  "keywords": [
+    "seo",
+    "articles",
+    "content",
+    "citations",
+    "search console",
+    "publishing",
+    "mcp"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "BirchSeek",
+        "shortDescription": "SEO articles with every claim cited",
+        "longDescription": "BirchSeek writes SEO articles for your site and shows the source of each fact. Your agent reads your Search Console queries, starts an article, checks each claim against the page it cites, and asks you before it approves or publishes. It works with GitHub, WordPress, Webflow, Shopify, Ghost and more. You sign in with OAuth and choose the scopes. BirchSeek is a paid service: plans are USD 79, 139 and 499 a month.",
+        "developerName": "BirchSeek",
+        "category": "Productivity",
+        "capabilities": [
+          "Read",
+          "Write"
+        ],
+        "websiteURL": "https://birchseek.com",
+        "privacyPolicyURL": "https://birchseek.com/privacy-policy/",
+        "termsOfServiceURL": "https://birchseek.com/terms-of-service/",
+        "defaultPrompt": [
+          "List my BirchSeek projects and the credits I have left.",
+          "Show the queries where my site ranks 11 to 30 and suggest the next article.",
+          "Start an article on the best keyword and stop at the brief for my approval."
+        ],
+        "composerIcon": "./assets/logo.png",
+        "logo": "./assets/logo.png"
+      }
+    }
+  }
+}

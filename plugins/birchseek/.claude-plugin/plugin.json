@@ -1,14 +1,25 @@
 {
   "name": "birchseek",
   "displayName": "BirchSeek",
-  "version": "1.0.0",
-  "description": "Research keywords, write cited SEO articles, approve each gate and publish, from Claude Code",
+  "version": "1.1.0",
+  "description": "Research keywords, write SEO articles with every claim cited, approve each gate and publish, from Claude",
   "author": {
     "name": "BirchSeek",
+    "email": "contact@birchseek.com",
     "url": "https://birchseek.com"
   },
   "homepage": "https://birchseek.com/docs/mcp-claude-code/",
-  "repository": "https://github.com/zhom/birchseek-claude-plugin",
+  "repository": "https://github.com/birchseek/agent-plugin",
   "license": "MIT",
-  "keywords": ["seo", "mcp", "articles", "publishing"]
+  "supportUrl": "https://birchseek.com/docs/contact/",
+  "keywords": [
+    "seo",
+    "articles",
+    "content",
+    "citations",
+    "search console",
+    "publishing",
+    "mcp"
+  ],
+  "privacyPolicyUrl": "https://birchseek.com/privacy-policy/"
 }

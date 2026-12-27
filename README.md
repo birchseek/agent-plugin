@@ -1,52 +1,105 @@
-# BirchSeek plugin for Claude Code
+# BirchSeek for AI agents
 
-This plugin connects [BirchSeek](https://birchseek.com) to Claude Code. It adds:
+[BirchSeek](https://birchseek.com) writes SEO articles for your site and checks each claim against
+the page it cites. This repository connects it to your agent: the MCP server address, a plugin
+manifest for each agent platform, and a skill for the approval loop. BirchSeek itself is a hosted,
+closed-source service with paid plans.
 
-- the BirchSeek MCP server (`https://api.birchseek.com/v1/mcp`)
-- a skill that tells Claude how to run an article from topic to publish: the `next_action` loop, the four gates, credits and the quality bar
+The MCP server is `https://api.birchseek.com/v1/mcp` (Streamable HTTP). Your client registers itself,
+BirchSeek opens in your browser, you choose the scopes and select **Allow**. The `publish` scope is
+off until you turn it on.
 
 ## Install
 
-In Claude Code:
-
-```
-/plugin marketplace add zhom/birchseek-claude-plugin
-/plugin install birchseek@birchseek
-```
-
-Or in your shell:
+### Claude Code
 
 ```sh
-claude plugin marketplace add zhom/birchseek-claude-plugin
+claude plugin marketplace add birchseek/agent-plugin
 claude plugin install birchseek@birchseek
 ```
 
-Then run `/mcp`, select `birchseek` and sign in. BirchSeek opens in your browser. Choose the scopes and click **Allow**.
+Then run `/mcp`, select `birchseek` and sign in.
+
+The plugin for Claude uses `https://api.birchseek.com/v1/mcp/no-ai-images`, which leaves out the two
+tools that make or edit images. For all tools, add the server yourself:
+
+```sh
+claude mcp add --transport http birchseek https://api.birchseek.com/v1/mcp
+```
+
+### Claude on the web and Claude Desktop
+
+Open **Customize**, **Connectors**, **Add custom connector**. Name it BirchSeek and paste
+`https://api.birchseek.com/v1/mcp/no-ai-images`.
+
+### Codex
+
+```sh
+codex plugin marketplace add birchseek/agent-plugin
+codex plugin add birchseek@birchseek
+```
+
+Or the server only:
+
+```sh
+codex mcp add birchseek --url https://api.birchseek.com/v1/mcp
+codex mcp login birchseek
+```
+
+### Cursor and Grok Build
+
+Add this to `~/.cursor/mcp.json`:
+
+```json
+{ "mcpServers": { "birchseek": { "url": "https://api.birchseek.com/v1/mcp" } } }
+```
+
+### Gemini CLI
+
+```sh
+gemini extensions install https://github.com/birchseek/agent-plugin
+```
+
+### VS Code
+
+Run **MCP: Add Server**, choose **HTTP**, and paste `https://api.birchseek.com/v1/mcp`.
+
+### Cline and other clients
+
+Add a remote server with the type `streamableHttp`:
+
+```json
+{
+  "mcpServers": {
+    "birchseek": { "type": "streamableHttp", "url": "https://api.birchseek.com/v1/mcp" }
+  }
+}
+```
+
+A client without OAuth takes a token from **Settings, Account, API tokens** in BirchSeek as the header
+`Authorization: Bearer bsk_mcp_...`.
 
 ## Check it
 
-Ask Claude: "List my BirchSeek projects." Claude calls `list_projects` and shows your projects.
+Ask your agent: "List my BirchSeek projects." It calls `list_projects` and shows them.
 
-## Use an API token
+## What the agent can do
 
-The plugin signs in with OAuth. To use a `bsk_mcp_` API token, do not install the plugin. Add the server by hand:
-
-```sh
-claude mcp add --transport http birchseek https://api.birchseek.com/v1/mcp \
-  --header "Authorization: Bearer $BIRCHSEEK_MCP_TOKEN"
-```
+- Read your Search Console queries, analytics, articles and results
+- Research keywords and queue them
+- Write an article through eight steps, with your approval at the topic, brief, draft and publish gates
+- Fix claims that do not pass, edit sections and change the images
+- Publish to your connected site, when you gave the `publish` scope
 
 ## Docs
 
-- [Claude Code setup](https://birchseek.com/docs/mcp-claude-code/)
-- [Safe agentic publishing](https://birchseek.com/docs/safe-agentic-publishing/)
 - [MCP server reference](https://birchseek.com/docs/mcp/)
+- [Safe agentic publishing](https://birchseek.com/docs/safe-agentic-publishing/)
+- [Support](https://birchseek.com/docs/contact/)
+- [Privacy policy](https://birchseek.com/privacy-policy/)
 
-## Update
-
-```
-/plugin marketplace update birchseek
-```
+`skills/` and `plugins/birchseek/skills/` hold the same skill, the second one with the words for
+Claude. Change both.
 
 ## License
 

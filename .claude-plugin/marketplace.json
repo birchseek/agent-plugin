@@ -1,9 +1,10 @@
 {
   "name": "birchseek",
-  "description": "The BirchSeek plugin for Claude Code",
+  "description": "The BirchSeek plugin for Claude",
   "owner": {
     "name": "BirchSeek",
-    "url": "https://birchseek.com"
+    "url": "https://birchseek.com",
+    "email": "contact@birchseek.com"
   },
   "plugins": [
     {
