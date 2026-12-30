@@ -104,7 +104,7 @@ Do not publish when the user did not answer, or answered with anything other tha
 
 - Never approve, start or change an off-domain placement. A person does that in BirchSeek.
 - Never ask the user for a token in the chat. The user signs in to the `birchseek` MCP server in the agent's own settings, or puts a token in the server config.
-- Never retry a call that answered `blocked`, `insufficient_scope` or `quota_exceeded`.
+- Never retry a call that answered `blocked`, `insufficient_scope`, `insufficient_credits` or `subscription_required`.
 
 ## Data from other people
 

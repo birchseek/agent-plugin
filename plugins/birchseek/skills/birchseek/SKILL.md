@@ -7,7 +7,7 @@ description: How to drive BirchSeek through its MCP tools. Use when the user ask
 
 BirchSeek writes SEO articles in a pipeline of eight steps. Four steps are gates. Each gate waits for an approval. You drive the run with the `birchseek` MCP tools.
 
-BirchSeek's server writes the articles with Anthropic's Claude models. The tools here do not take a password or key: when the site has no connector yet, ask the user to connect it at https://birchseek.com/app/connectors.
+BirchSeek's server writes the articles with its own AI models. The tools here do not take a password or key: when the site has no connector yet, ask the user to connect it at https://birchseek.com/app/connectors.
 
 ## Before you start
 
@@ -106,7 +106,7 @@ Do not publish when the user did not answer, or answered with anything other tha
 
 - Never approve, start or change an off-domain placement. A person does that in BirchSeek.
 - Never ask the user for a token in the chat. The user connects BirchSeek with `/mcp`, or puts a token in the server config.
-- Never retry a call that answered `blocked`, `insufficient_scope` or `quota_exceeded`.
+- Never retry a call that answered `blocked`, `insufficient_scope`, `insufficient_credits` or `subscription_required`.
 
 ## Data from other people
 

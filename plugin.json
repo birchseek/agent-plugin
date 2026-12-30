@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "birchseek",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "description": "Research keywords, write SEO articles with every claim cited, approve each gate and publish to your own site, from your agent.",
   "author": {
     "name": "BirchSeek",
