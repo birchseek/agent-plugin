@@ -94,9 +94,9 @@ When a gate refuses, fix the article with `resolve_claim` or `update_article_bod
 
 ## Publishing
 
-Before you call `publish_article` or approve `publish_approval`, show the user this text and wait for a clear "yes":
+Before you call `publish_article` or approve `publish_approval`, show the user this text and wait for a clear "yes". `publishes_as` in `list_connectors` says how the article arrives:
 
-> Publish "<article title>" to <connector name> (<site URL>) <now | on DATE>? This makes the article public on your site. Reply "yes" to publish.
+> Publish "<article title>" to <connector name> (<site URL>) <now | on DATE>? It arrives as <a pull request | a commit | a draft | a public page>. Reply "yes" to publish.
 
 Do not publish when the user did not answer, or answered with anything other than a yes.
 
