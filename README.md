@@ -46,6 +46,10 @@ images. For all tools, add the server yourself:
 claude mcp add --transport http birchseek https://api.birchseek.com/v1/mcp
 ```
 
+The whole server has more than 150 tools. For a client that loads each tool into its context, use
+`https://api.birchseek.com/v1/mcp/core` in any command here. It has the 24 tools that take an article
+from the keyword to the publish.
+
 ### Claude on the web and Claude Desktop
 
 Open **Customize**, **Connectors**, **Add custom connector**. Name it BirchSeek and paste
