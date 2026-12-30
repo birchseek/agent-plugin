@@ -1,7 +1,7 @@
 {
   "name": "birchseek",
   "displayName": "BirchSeek",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "description": "Research keywords and publish SEO articles with every claim cited. BirchSeek writes them with Anthropic's Claude models",
   "author": {
     "name": "BirchSeek",

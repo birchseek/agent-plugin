@@ -100,6 +100,9 @@ the claims, and you approve them. See the [privacy policy](https://birchseek.com
 - Fix claims that do not pass, edit sections and change the images
 - Publish to your connected site, when you gave the `publish` scope
 
+The skill tells the agent to ask you before each call that spends credits, publishes, mails someone,
+deletes something or ends access.
+
 ## Docs
 
 - [MCP server reference](https://birchseek.com/docs/mcp/)
