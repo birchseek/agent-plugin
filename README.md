@@ -18,7 +18,9 @@ closed-source service with paid plans.
 - What is free: There is no free plan and no trial. The website audit, the SEO tools and the demo
   dashboard are free and need no account.
 - How to start: Sign in with an email code at https://birchseek.com/login/, choose a plan and add your
-  site. An AI agent connects at https://api.birchseek.com/v1/mcp.
+  site. An AI agent connects at https://api.birchseek.com/v1/mcp. If you have no account, it can open
+  one with POST https://api.birchseek.com/v1/api/accounts and give you a link to accept it
+  ([how](https://birchseek.com/docs/agents/#open-an-account-for-the-person)).
 
 ## Connect
 
