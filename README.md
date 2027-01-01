@@ -41,8 +41,8 @@ Then run `/mcp`, select `plugin:birchseek:birchseek` and sign in.
 
 The plugin for Claude uses `https://api.birchseek.com/v1/mcp/directory`. It leaves out the tools that
 make images with AI, the tools that take a password or key (connect your site in the BirchSeek
-dashboard), the autopilot settings and the backlink exchange. An article started there gets no AI
-images. For all tools, add the server yourself:
+dashboard) and the autopilot settings. An article started there gets no AI images. For all tools, add
+the server yourself:
 
 ```sh
 claude mcp add --transport http birchseek https://api.birchseek.com/v1/mcp
